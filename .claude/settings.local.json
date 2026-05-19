@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m venv .venv)",
+      "Bash(python -m venv .venv)",
+      "Bash(git *)",
+      "Bash(ssh-keygen -t ed25519 -C \"2388211245@qq.com\" -f ~/.ssh/id_ed25519 -N \"\")",
+      "Bash(ssh *)",
+      "Bash(bash *)",
+      "Bash(npm --version)",
+      "Bash(pip list *)",
+      "Bash(python -m pomodoro)",
+      "Bash(timeout 5 python -c \"from pomodoro.main import main; print\\('import OK'\\)\")",
+      "Bash(echo \"exit code: $?\")",
+      "Bash(pip install *)",
+      "Bash(python main.py)",
+      "Bash(pip uninstall *)",
+      "Bash(where.exe *)",
+      "Bash(python timer.py)",
+      "Bash(python -c \"from app_window import PomodoroWindow; print\\('Import successful'\\)\")"
+    ]
+  }
+}
